@@ -102,10 +102,10 @@ public class UdpChatTerminal extends JFrame {
     }
 
     public static void main(String[] args) {
-        JTextField nameField = new JTextField("Terminal 1");
-        JTextField myPortField = new JTextField("5000");
-        JTextField partnerIpField = new JTextField("localhost");
-        JTextField partnerPortField = new JTextField("5001");
+        JTextField nameField = new JTextField("Terminal 2");
+        JTextField myPortField = new JTextField("5001");
+        JTextField partnerIpField = new JTextField("192.168.1.31");
+        JTextField partnerPortField = new JTextField("5000");
 
         Object[] fields = {
                 "Terminal Name:", nameField,
