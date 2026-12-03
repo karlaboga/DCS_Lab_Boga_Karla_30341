@@ -64,8 +64,8 @@ public class Inversor {
 			grdT1.condition = T1Ct1;
 
 			ArrayList<PlaceNameWithWeight> input = new ArrayList<>();
-			input.add(new PlaceNameWithWeight("P1", 1F));
-			input.add(new PlaceNameWithWeight("P2", 2F));
+			input.add(new PlaceNameWithWeight("P1", 2F));
+			input.add(new PlaceNameWithWeight("P2", 1F));
 
 			ArrayList<String> twoOutput = new ArrayList<>();
 			twoOutput.add("P3");

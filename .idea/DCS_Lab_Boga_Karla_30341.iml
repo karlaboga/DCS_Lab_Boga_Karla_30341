@@ -3,6 +3,7 @@
   <component name="NewModuleRootManager" inherit-compiler-output="true">
     <exclude-output />
     <content url="file://$MODULE_DIR$">
+      <sourceFolder url="file://$MODULE_DIR$/All_Petri_Nets_Framework_4_IntelliJ-master/All_Petri_FW/All_Petri_FW/src" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/DCS_Network_Programming-main/Labnet/src" isTestSource="false" />
     </content>
     <orderEntry type="inheritedJdk" />
