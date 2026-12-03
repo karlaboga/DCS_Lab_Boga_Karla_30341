@@ -9,7 +9,7 @@ public class HttpServer extends Thread
 	//standard port
 	private final static int PORT = 80;
 	
-	private final String iniContext="C:\\Coding\\GitHub Repositories\\DCS_Network_Programming\\Labnet\\src\\lab\\scd\\net\\httpexample";
+	private final String iniContext="C:\\Users\\Karla\\UTCN\\an4\\_UPC\\DCS\\DCS_Lab_Boga_Karla_30341\\DCS_Network_Programming-main\\Labnet\\src\\lab\\scd\\net\\httpexample";
 	private boolean alive;
 	
 	private ServerSocket ss;
